@@ -4,7 +4,9 @@ from .database import Base
 class User(Base):
     __tablename__ = "users"
 
-    id = Column(Integer, primary_key=True, autoincrement=True, index=True)
+    id = Column(Integer, autoincrement=True, primary_key=True, nullable=False)
     user_name = Column(String[50], nullable=False)
     email = Column(String[100], unique=True, nullable=False)
-    hashed_password = Column(String[255], nullable=False)
+    hash_password = Column(String[255], nullable=False)
+
+

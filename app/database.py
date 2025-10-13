@@ -2,9 +2,9 @@ from sqlalchemy import create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
-DATABASE_URL = "sqlite:///./estoque.db"
+DATABASE_URL = "sqlite:///./Estoque.db"
 
-engine = create_engine(DATABASE_URL, connect_args={"check_same_threads":False})
+engine = create_engine(DATABASE_URL, connect_args={"check_same_thread":False})
 
 SessionLocall = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 

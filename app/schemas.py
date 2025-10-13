@@ -8,7 +8,7 @@ class CreateUser(UserBase):
     password: str
 
 class User(UserBase):
-    id = int
+    id: int
 
     class Config:
         from_attributes = True
